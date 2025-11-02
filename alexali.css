@@ -1,0 +1,28 @@
+h1 {color : #004170;
+	font-size : 100px;
+	font-family : Sans-serif;
+	text-align : center;
+	margin-top : 0;
+	-webkit-text-stroke-width : 1px;
+	-webkit-text-stroke-color: #004170;  }
+	
+button {
+    background-color: white;
+    padding: 20px 40px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+button:hover {
+    background-color: red; 
+  }
+			
+body { background-image: url(https://www.the-sun.com/wp-content/uploads/sites/6/2023/01/general-view-parc-des-princes-242497227.jpg?strip=all&quality=100&w=1920&h=1080&crop=1);
+	   background-repeat : no-repeat;
+	   background-size : cover;
+       background-position : top; }
+	   
+	
+	
+	 

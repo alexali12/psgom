@@ -1,0 +1,41 @@
+
+		 
+h1 {color : white;
+	font-size : 65px;
+	font-family : Sans-serif;
+	text-align : center;
+	margin-top : 0;
+	-webkit-text-stroke-width : 2px;
+    -webkit-text-stroke-color: #004170; 	}
+	
+button {
+    background-color: black;
+    color: blue;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+button:hover {
+    background-color: white; 
+  }
+  
+body { background-image : url(https://wallpaperaccess.com/full/2686152.jpg);
+	   background-repeat : no-repeat;
+	   background-size : cover;
+	   background-position : top; }
+	  
+img { color : red;
+	  margin-top: 50px;
+	  cursor: pointer;	  }
+	  
+p { color : white;
+	font-size : 30px;
+	font-family : Sans-serif;
+	text-align : center;
+	margin : 60px 30px auto;
+	-webkit-text-stroke-width : 1px;
+	-webkit-text-stroke-color : black;
+	background-color : #004170; 	}
